@@ -1,0 +1,3 @@
+Test wiki.
+
+[[Another Page]]
